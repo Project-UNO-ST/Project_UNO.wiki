@@ -14,6 +14,7 @@
 * 파이썬 버전 : 3.10
 * 통합 개발 환경 : VSC
 * 커밋 타입 : [참고](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Git-reference-link)
+* 파이썬 표기법 : [참고](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Python-reference-link)
 
 # To Do
 * 클래스 다이어그램 만들기
