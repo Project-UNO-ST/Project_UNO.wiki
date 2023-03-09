@@ -1,1 +1,4 @@
 Welcome to the Project_UNO wiki!
+
+# Meeting Log
+* [Meeting Log #1](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Meeting-Log-%231)
