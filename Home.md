@@ -7,3 +7,4 @@ Welcome to the Project_UNO wiki!
 
 ## Reference
 * [Git](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Git-reference-link)
+* [Python](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Python-reference-link)
