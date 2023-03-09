@@ -1,0 +1,1 @@
+* [파이썬 표기법](https://mentha2.tistory.com/186)
