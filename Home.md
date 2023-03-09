@@ -5,6 +5,9 @@ Welcome to the Project_UNO wiki!
 ## Meeting Log
 * [Meeting Log #1](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Meeting-Log-%231)
 
+## Document
+* [멤버 활동 문서](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Member)
+
 ## Reference
 * [Git](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Git-reference-link)
 * [Python](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Python-reference-link)
