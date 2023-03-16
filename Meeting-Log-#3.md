@@ -5,18 +5,16 @@
 # In Progress
 * 각자 개발할 부분
 ### 노다빈
-카드
+메인 메뉴 배경, 카드 UI, 인게임 배경
 ### 김민제
-메인메뉴
-설정
+초기 실행, 메인 메뉴, 설정화면까지만 기능
 ### 홍영진
-인게임
+인게임 GameManager 클래스 턴제 구현
 ### 박동휘
-인게임
+인게임 GameManager 클래스 카드 관련 
 
 # To Do
-* 각자 기능 개발
-* 개발사항 Merge
+* 각자 기능 브랜치 나누어 개발
 
 # Participants
 * [Noh Da-Bin](https://github.com/nodb)
