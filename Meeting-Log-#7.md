@@ -1,12 +1,11 @@
 # Contents
-* 백로그 확인(Trello)
+* Backlog 확인(Trello)
 * 각자 개발 현황 확인
-* Merge 여부 확인
+* Pull Request 상호 확인
+* 메인으로 Merge
+* 다음 각자 개발할 부분 Backlog에서 정하기
 
 # In Progress
-* 제시된 안건들
-
-
 ### 개발 진행 상황
 **노다빈**
 - [X] 인게임 구성 구현 -> 추가 필요
