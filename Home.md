@@ -24,3 +24,5 @@ Welcome to the Project_UNO wiki!
 ## Reference
 * [Git](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Git-reference-link)
 * [Python](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Python-reference-link)
+* [브랜치/커밋](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98%EC%99%80-%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5)
+* [폴더이름](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/%ED%8F%B4%EB%8D%94%EB%AA%85-%ED%86%B5%ED%95%A9)
