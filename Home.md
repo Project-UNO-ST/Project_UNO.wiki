@@ -17,6 +17,8 @@ Welcome to the Project_UNO wiki!
 
 ## Document
 * [멤버 활동 문서](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Member)
+* [멤버 활동 문서](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Member)
+
 * [테스트 코드] (https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/TestCode)
 
 ## Reference
