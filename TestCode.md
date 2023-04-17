@@ -17,12 +17,12 @@
 ![test00](https://user-images.githubusercontent.com/62371491/232525323-bb06e203-99cc-4f03-b36d-c1dbae0a429c.png)
 
 ### 스토리모드 B
-2명의 컴퓨터 플레이어와 대전하여, 첫 카드를 제외한 모든 카드가 같은 수만큼 플레이어들에게 분배됩니다.
+3명의 컴퓨터 플레이어와 대전하여, 첫 카드를 제외한 모든 카드가 같은 수만큼 플레이어들에게 분배됩니다.
 
 ![test3](https://user-images.githubusercontent.com/62371491/232524389-d74212ce-1d19-4f66-9922-6eb1a8d05e85.png)
 
 ### 스토리모드 C
-1명의 컴퓨터 플레이어와 대전하여, 매 5턴마다 낼 수 있는 카드의 색상이 무작위로 변경됩니다.
+2명의 컴퓨터 플레이어와 대전하여, 매 5턴마다 낼 수 있는 카드의 색상이 무작위로 변경됩니다.
 
 ![test4](https://user-images.githubusercontent.com/62371491/232524409-eecd1352-6bf1-4702-b22f-5dad36349f6e.png)
 
