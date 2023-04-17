@@ -13,14 +13,17 @@
 ### 스토리모드 A
 첫 분배 시 컴퓨터가 기술 카드를 50% 더 높은 확률로 받게 됩니다. 
 컴퓨터가 기술카드를 조합하여 2장 이상의 카드를 한번에 내는 콤보를 사용합니다.
+
 ![test2](https://user-images.githubusercontent.com/62371491/232524279-09cad504-3311-4567-a8c1-eaa46d7e5a59.png)
 
 ### 스토리모드 B
 2명의 컴퓨터 플레이어와 대전하여, 첫 카드를 제외한 모든 카드가 같은 수만큼 플레이어들에게 분배됩니다.
+
 ![test3](https://user-images.githubusercontent.com/62371491/232524389-d74212ce-1d19-4f66-9922-6eb1a8d05e85.png)
 
 ### 스토리모드 C
 1명의 컴퓨터 플레이어와 대전하여, 매 5턴마다 낼 수 있는 카드의 색상이 무작위로 변경됩니다.
+
 ![test4](https://user-images.githubusercontent.com/62371491/232524409-eecd1352-6bf1-4702-b22f-5dad36349f6e.png)
 
 ### 스토리모드 D
