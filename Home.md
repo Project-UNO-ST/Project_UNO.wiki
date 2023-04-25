@@ -13,6 +13,7 @@ Welcome to the Project_UNO wiki!
 * [Meeting Log #8](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Meeting-Log-%238)
 * [Meeting Log #9](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Meeting-Log-%239)
 * [Meeting Log #10](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Meeting-Log-%2310)
+* [Meeting Log #11](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Meeting-Log-%2311)
 
 ## BackLog
 * [Team 07 | Trello](https://trello.com/b/9JmrYmVB/team-07)
