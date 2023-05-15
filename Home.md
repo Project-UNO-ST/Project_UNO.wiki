@@ -27,6 +27,7 @@ Welcome to the Project_UNO wiki!
 ## Document
 * [멤버 활동 문서](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Member)
 * [테스트 코드](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%93%9C)
+* [테스트 실행 방법](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%A4%ED%96%89-%EB%B0%A9%EB%B2%95)
 
 ## Reference
 * [Git](https://github.com/Seoultech-Software-Engineering/Project_UNO/wiki/Git-reference-link)
