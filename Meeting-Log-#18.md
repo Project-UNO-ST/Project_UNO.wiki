@@ -7,13 +7,6 @@
 
 # In Progress
 * 제시된 안건들
-  * 게임 시작 로직
-  1. multi_lobby : 서버 게임 시작 버튼
-  2. Multi_Start_Setting : start 함수
-  3. Multi_Client : 메시지 보내기
-  4. Multi_Start_Setting : 각자 메시지 받고 해당 내용 EVENT_START_MULTI 이벤트
-  5. main : 메시지 내용대로 Multi_Single 생성
-  6. Multi_Single : Multi_GameManager 생성
 
 ### 개발 진행 상황
 **노다빈**
