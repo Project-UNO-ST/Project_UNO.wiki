@@ -3,31 +3,22 @@
 * 각자 개발 현황 확인
 * Pull Request 상호 확인
 * 메인으로 Merge
-* 다음 각자 개발할 부분 Backlog에서 정하기
 
 # In Progress
-* 제시된 안건들
+* 제시된 개발 안건들
+  * 와일드 카드 선택
 
 ### 개발 진행 상황
-**노다빈**
-- [ ] 
+## 진행중
 
-**김민제**
-- [ ] 
-
-**홍영진**
-**박동휘**
-- [ ] 
+## 완료
+~~멀티플레이 시작~~  
 
 ### Merge 여부
 * 모든 브랜치 main으로 Merge 완료
 
 # To Do
-* 각자 기능 브랜치 나누어 개발
-  * 노다빈 : 
-  * 김민제 : 
-  * 홍영진 : 
-  * 박동휘 : 
+
 
 # Participants
 * [Noh Da-Bin](https://github.com/nodb)
@@ -36,4 +27,4 @@
 * [donggu-28](https://github.com/donggu-28)
 
 # Date
-2023.05.18
+2023.05.22
